@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #222;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff385c;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+
+/* PARTE PRINCIPAL */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: #f7f7f7;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+.busca {
+    background: white;
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+.busca input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 16px;
+}
+
+
+button {
+    background: #ff385c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #e91e4d;
+}
+
+
+/* CARDS */
+
+.garagens {
+    padding: 50px 8%;
+}
+
+
+.garagens h2,
+.como-funciona h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    padding-bottom: 20px;
+    background: white;
+}
+
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.card h3,
+.card p {
+    margin: 15px;
+}
+
+
+.card button {
+    margin-left: 15px;
+}
+
+
+/* COMO FUNCIONA */
+
+.como-funciona {
+    background: #f7f7f7;
+    padding: 50px 8%;
+}
+
+
+.passos {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.passos div {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #222;
+    color: white;
+}
+
+
+
+/* CELULAR */
+
+@media(max-width: 700px){
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+
+    .busca {
+        flex-direction: column;
+        border-radius: 20px;
+    }
+
+
+    .cards {
+        justify-content: center;
+    }
+
+}
